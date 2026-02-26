@@ -228,7 +228,7 @@ export default function Home() {
           </h2>
           <p className="mt-4 text-gray-500 dark:text-gray-400 leading-relaxed">
             Si te interesa apoyar proyectos sociales, campañas de donación, o simplemente quieres
-            vestir con causa — estás en el lugar correcto.
+            vestir con causa, estás en el lugar correcto.
           </p>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
             <Link

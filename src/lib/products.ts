@@ -46,7 +46,8 @@ export const products: Product[] = [
       { name: "Verde Bosque", hex: "#2D6A4F" },
       { name: "Crema", hex: "#FEFAE0" },
     ],
-    images: ["/products/playera-naturaleza.webp"],
+    images: [],
+    comingSoon: true,
   },
   {
     id: "playera-comunidad",
@@ -61,7 +62,8 @@ export const products: Product[] = [
       { name: "Azul Marino", hex: "#1B3A5C" },
       { name: "Gris", hex: "#6B7280" },
     ],
-    images: ["/products/playera-comunidad.webp"],
+    images: [],
+    comingSoon: true,
   },
   {
     id: "sudadera-clasica",
@@ -114,8 +116,9 @@ export const products: Product[] = [
       { name: "Beige", hex: "#D4A574" },
       { name: "Negro", hex: "#1a1a1a" },
     ],
-    images: ["/products/sudadera-premium.webp"],
+    images: [],
     badge: "Edición Limitada",
+    comingSoon: true,
   },
   {
     id: "sudadera-zip",
@@ -130,7 +133,8 @@ export const products: Product[] = [
       { name: "Azul Marino", hex: "#1B3A5C" },
       { name: "Gris Melange", hex: "#9CA3AF" },
     ],
-    images: ["/products/sudadera-zip.webp"],
+    images: [],
+    comingSoon: true,
   },
   {
     id: "playera-colores",
