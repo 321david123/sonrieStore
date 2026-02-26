@@ -90,7 +90,7 @@ export default function Home() {
                     alt="Sonríe México"
                     width={180}
                     height={180}
-                    className="w-36 sm:w-44 md:w-48 h-auto dark:invert"
+                    className="w-36 sm:w-44 md:w-48 h-auto"
                   />
                 </div>
                 <div className="deco-circle w-14 h-14 -top-4 -right-4" />

@@ -19,7 +19,7 @@ export default function ProductImagePlaceholder({
 }: Props) {
   if (imageSrc) {
     return (
-      <div className="relative w-full h-full bg-white dark:bg-gray-900/20">
+      <div className="relative w-full h-full bg-white">
         <Image
           src={imageSrc}
           alt={name}

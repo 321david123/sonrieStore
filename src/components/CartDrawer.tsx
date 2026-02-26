@@ -60,10 +60,10 @@ export default function CartDrawer() {
             className="fixed top-0 right-0 h-full w-full max-w-md bg-white dark:bg-dark-bg z-50 shadow-2xl flex flex-col"
           >
             {/* Header */}
-            <div className="flex items-center justify-between p-5 border-b border-black/5 dark:border-white/5">
+            <div className="flex items-center justify-between p-5 border-b border-black/10 dark:border-white/10">
               <div className="flex items-center gap-2.5">
-                <ShoppingBag className="w-5 h-5" />
-                <h2 className="font-bold text-lg">Tu Carrito</h2>
+                <ShoppingBag className="w-5 h-5 text-gray-800 dark:text-gray-100" />
+                <h2 className="font-bold text-lg text-gray-900 dark:text-white">Tu Carrito</h2>
                 {totalItems > 0 && (
                   <span className="bg-navy dark:bg-sky-sonrie text-white dark:text-dark-bg text-[10px] font-bold px-2 py-0.5 rounded-full">
                     {totalItems}
@@ -72,7 +72,7 @@ export default function CartDrawer() {
               </div>
               <button
                 onClick={() => setIsCartOpen(false)}
-                className="p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+                className="p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-gray-700 dark:text-gray-200"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -82,8 +82,8 @@ export default function CartDrawer() {
             <div className="flex-1 overflow-y-auto p-5">
               {items.length === 0 ? (
                 <div className="flex flex-col items-center justify-center h-full text-center">
-                  <ShoppingBag className="w-12 h-12 text-gray-300 dark:text-gray-600 mb-3" />
-                  <p className="text-gray-500 dark:text-gray-400 font-medium text-sm">
+                  <ShoppingBag className="w-12 h-12 text-gray-300 dark:text-gray-500 mb-3" />
+                  <p className="text-gray-500 dark:text-gray-300 font-medium text-sm">
                     Tu carrito está vacío
                   </p>
                 </div>
@@ -124,7 +124,7 @@ export default function CartDrawer() {
                           <h4 className="font-bold text-xs text-gray-900 dark:text-white truncate">
                             {item.product.name}
                           </h4>
-                          <p className="text-[11px] text-gray-400 mt-0.5">
+                          <p className="text-[11px] text-gray-500 dark:text-gray-300 mt-0.5">
                             {item.size} · {item.color}
                           </p>
                           <p className="font-bold text-xs text-navy dark:text-sky-sonrie mt-1">
@@ -141,11 +141,11 @@ export default function CartDrawer() {
                                   item.quantity - 1
                                 )
                               }
-                              className="w-6 h-6 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors"
+                              className="w-6 h-6 rounded-full bg-gray-200 dark:bg-dark-bg flex items-center justify-center hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors text-gray-700 dark:text-gray-200"
                             >
                               <Minus className="w-3 h-3" />
                             </button>
-                            <span className="text-xs font-bold w-5 text-center">
+                            <span className="text-xs font-bold w-5 text-center text-gray-900 dark:text-white">
                               {item.quantity}
                             </span>
                             <button
@@ -157,7 +157,7 @@ export default function CartDrawer() {
                                   item.quantity + 1
                                 )
                               }
-                              className="w-6 h-6 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors"
+                              className="w-6 h-6 rounded-full bg-gray-200 dark:bg-dark-bg flex items-center justify-center hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors text-gray-700 dark:text-gray-200"
                             >
                               <Plus className="w-3 h-3" />
                             </button>
@@ -165,7 +165,7 @@ export default function CartDrawer() {
                               onClick={() =>
                                 removeItem(item.product.id, item.size, item.color)
                               }
-                              className="ml-auto p-1.5 rounded-full hover:bg-red-50 dark:hover:bg-red-900/20 text-gray-300 hover:text-red-500 transition-colors"
+                              className="ml-auto p-1.5 rounded-full hover:bg-red-50 dark:hover:bg-red-900/30 text-gray-400 dark:text-gray-400 hover:text-red-500 dark:hover:text-red-400 transition-colors"
                             >
                               <Trash2 className="w-3.5 h-3.5" />
                             </button>
@@ -180,9 +180,9 @@ export default function CartDrawer() {
 
             {/* Footer */}
             {items.length > 0 && (
-              <div className="p-5 border-t border-black/5 dark:border-white/5 space-y-4">
+              <div className="p-5 border-t border-black/10 dark:border-white/10 space-y-4">
                 <div className="flex justify-between items-center">
-                  <span className="text-gray-500 text-sm font-medium">Total</span>
+                  <span className="text-gray-600 dark:text-gray-300 text-sm font-medium">Total</span>
                   <span className="text-xl font-black text-navy dark:text-white">
                     {formatPrice(totalPrice)}
                   </span>
@@ -194,7 +194,7 @@ export default function CartDrawer() {
                 >
                   {loading ? "PROCESANDO..." : "PAGAR CON STRIPE"}
                 </button>
-                <p className="text-[11px] text-center text-gray-400">
+                <p className="text-[11px] text-center text-gray-400 dark:text-gray-400">
                   Pago seguro procesado por Stripe
                 </p>
               </div>

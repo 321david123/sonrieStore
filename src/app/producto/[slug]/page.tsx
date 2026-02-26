@@ -238,10 +238,10 @@ function ProductDetail({ product }: { product: Product }) {
               ].map((b) => (
                 <div
                   key={b.label}
-                  className="text-center p-3 rounded-xl bg-gray-50 dark:bg-dark-card border border-black/5 dark:border-white/5"
+                  className="text-center p-3 rounded-xl bg-gray-100 dark:bg-dark-card border border-black/5 dark:border-white/10"
                 >
-                  <div className="text-gray-400 flex justify-center mb-1">{b.icon}</div>
-                  <p className="text-[10px] text-gray-400 font-medium">{b.label}</p>
+                  <div className="text-gray-500 dark:text-gray-300 flex justify-center mb-1">{b.icon}</div>
+                  <p className="text-[10px] text-gray-500 dark:text-gray-300 font-medium">{b.label}</p>
                 </div>
               ))}
             </div>
